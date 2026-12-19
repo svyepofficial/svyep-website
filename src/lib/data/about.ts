@@ -98,7 +98,7 @@ const about = {
 		},
 		{
 			name: 'Zanda Zhu',
-			position: '',
+			position: 'Youth Leader',
 			description:
 				'Zanda Zhu is a junior at BASIS Independent Silicon Valley with a passion for competitive programming and mathematics. A USACO Finalist and USAMO qualifier, he is president of the Competitive Programming Club and vice president of the Math Club. Zanda is a student developer on Leadways, an AI-powered school platform that teachers, the principal and families at a K-8 school use every day. Building software that real people depend on has taught him that AI makes careful engineering more important, not less. Through the Silicon Valley Youth Entrepreneurship Program (SVYEP), Zanda has volunteered at AI events and written articles summarizing them. He is also interested in how AI shapes public policy. Outside of academics, he plays piano and guitar and loves to swim.',
 			image: '/images/about/zanda-z.webp',

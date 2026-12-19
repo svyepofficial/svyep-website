@@ -197,8 +197,7 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ### Team (end-of-list "awaiting a photo or bio" group: Zixuan, Derek, Leo, Lori)
 
-- Added 2026-12-18 with blank titles until the user sends them: **Zixuan Ye** (also needs a photo) and **Zanda Zhu**
-  (complete otherwise).
+- **Zixuan Ye** (added 2026-12-18) has a blank title until the user sends one, and also needs a photo.
 - **Placeholder images + bios needed**: **Derek Meng, Leo Shi** (added 2026-08-21, no photo
   and no bio yet), and **Lori Ji** (bio added 2026-08-25, still needs a photo).
   Previous member Lotus Wu also uses a placeholder. Drop
