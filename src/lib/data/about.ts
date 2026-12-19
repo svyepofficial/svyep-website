@@ -96,7 +96,21 @@ const about = {
 			image: '/images/about/aiden-x.webp',
 			imageStyle: 'transform: scale(2.3) translateY(7%);'
 		},
-		// --- Awaiting a photo (grouped at the end until provided) ---
+		// --- Awaiting a photo or bio (grouped at the end until provided) ---
+		{
+			name: 'Zanda Zhu',
+			position: '',
+			description: 'Member bio coming soon.',
+			image: '/images/about/zanda-z.webp',
+			imageStyle: 'transform: scale(1.3) translateY(13%);'
+		},
+		{
+			name: 'Zixuan Ye',
+			position: '',
+			description:
+				'Zixuan Ye is a sophomore at Henry M. Gunn High School in Palo Alto, California, with interests in artificial intelligence, robotics, and computer science. He captains VEX Robotics team 1698V, a two-time World Championship finalist, and has reached USACO Gold and qualified for the AIME. He attended the 2026 UC Berkeley ROAR Academy, competed in the Simulation Racing Series, and serves as a ROAR Ambassador. Driven by a desire to apply technology to real-world challenges, Zixuan built Echo AI, an AI-powered accessibility app that helps deaf and hard-of-hearing people follow conversations through real-time transcription, speaker identification, and intelligent memory search.',
+			image: '/images/about/placeholder.svg'
+		},
 		{
 			name: 'Derek Meng',
 			position: 'Youth Leader',
@@ -177,7 +191,7 @@ const about = {
 			position: 'Chief Financial Officer',
 			education: 'UPenn Wharton',
 			description: 'Member bio coming soon.',
-			image: '/images/about/placeholder.svg'
+			image: '/images/about/leana-z.webp'
 		}
 	],
 	advisors: [

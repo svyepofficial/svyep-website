@@ -132,6 +132,7 @@ done purely via the CSS `imageStyle` transform (scale to zoom, translateY to shi
 - Aiden Xue: `transform: scale(2.3) translateY(7%);`
 - Elaine Luo: `transform: scale(1.05) translateY(10%);`
 - Tyrone Tan: `transform: scale(1.95);`
+- Zanda Zhu: `transform: scale(1.3) translateY(13%);` — the zoom hides the flat shoulder edges of the 3:4 photo.
 - Camille Wang: none (photo frames fine with plain `object-contain`).
 - Cindy Zhang: `transform: translateY(8%);`
 - Eric Cheung: `transform: translateY(12%);` — source is a tight 200x200 cut-out with almost no headroom, so
@@ -194,11 +195,13 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
   `articles/ybvc/TeamPhoto for AboutUs.webp` (possible future group photo). Delete if not wanted.
 - **Default OG image is still `logo.png`.** A wide event photo would preview better when links are shared.
 
-### Team (end-of-list "awaiting a photo" group: Derek, Leo, Lori)
+### Team (end-of-list "awaiting a photo or bio" group: Zanda, Zixuan, Derek, Leo, Lori)
 
+- **Zanda Zhu** (photo, needs a bio and title) and **Zixuan Ye** (bio, needs a photo and title) were added 2026-12-18;
+  the user is sending the rest. Titles are blank on purpose until then.
 - **Placeholder images + bios needed**: **Derek Meng, Leo Shi** (added 2026-08-21, no photo
   and no bio yet), and **Lori Ji** (bio added 2026-08-25, still needs a photo).
-  Previous members Lotus Wu and Leana Zhou also use placeholders. Drop
+  Previous member Lotus Wu also uses a placeholder. Drop
   `static/images/about/<firstname-lastinitial>.webp`, point `about.ts` at it, and move the member up out of
   the end "incomplete" group if they are in `team`.
 - **Advisor Rian Caesar** has no photo and no bio, and that is **intentional** — the user confirmed

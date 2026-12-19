@@ -78,7 +78,9 @@
 						/>
 					</div>
 					<h1 class="font-serif text-3xl tracking-tighter">{member.name}</h1>
-					<h2 class="text-base font-medium text-indigo-600">{member.position}</h2>
+					{#if member.position}
+						<h2 class="text-base font-medium text-indigo-600">{member.position}</h2>
+					{/if}
 					<p class="mt-2 text-center text-base font-extralight text-gray-400">
 						{member.description}
 					</p>
