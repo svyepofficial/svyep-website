@@ -2,6 +2,8 @@ import type { MarkdownPost } from '../../types';
 import { articleDates } from './article-dates';
 
 const archivePageSize = 10;
+// The newest few of each type stay listed however old they get, so no section ever empties into the archive.
+const keptPerType = 5;
 const pacificCalendar = new Intl.DateTimeFormat('en-CA', {
 	timeZone: 'America/Los_Angeles',
 	year: 'numeric',
@@ -36,17 +38,18 @@ const newestFirst = [...index].sort(
 
 export async function getChroniclePage(archive: boolean, requestedPage: number, now = new Date()) {
 	const cutoff = archiveCutoff(now);
-	const firstArchived = newestFirst.findIndex(({ date }) => date < cutoff);
-	const recentCount = firstArchived === -1 ? newestFirst.length : firstArchived;
-	const pages = archive
-		? Math.max(1, Math.ceil((index.length - recentCount) / archivePageSize))
-		: 1;
+	const all = await Promise.all(newestFirst.map(readArticle));
+	const seen: Record<string, number> = {};
+	const listed = all.filter(({ metadata: { type, date } }) => {
+		seen[type] = (seen[type] ?? 0) + 1;
+		return (date < cutoff && seen[type] > keptPerType) === archive;
+	});
+	const pages = archive ? Math.max(1, Math.ceil(listed.length / archivePageSize)) : 1;
 	const page = Number.isSafeInteger(requestedPage)
 		? Math.max(1, Math.min(requestedPage, pages))
 		: 1;
-	const start = archive ? recentCount + (page - 1) * archivePageSize : 0;
-	const end = archive ? start + archivePageSize : recentCount;
-	const selected = await Promise.all(newestFirst.slice(start, end).map(readArticle));
+	const start = (page - 1) * archivePageSize;
+	const selected = archive ? listed.slice(start, start + archivePageSize) : listed;
 	const articles = selected.map(({ slug, metadata }) => ({
 		slug,
 		title: metadata.title,

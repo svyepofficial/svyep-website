@@ -1,5 +1,4 @@
-// Chronicle publication days in Pacific time. Keep dates here so the listing can
-// select articles before importing their Markdown modules.
+// Chronicle publication days in Pacific time, used to sort and archive the listing.
 export const articleDates: Readonly<Record<string, string>> = {
 	// Original article metadata (001-002) and SVYEP's original RSS feed (003-018).
 	'001': '2024-02-14',

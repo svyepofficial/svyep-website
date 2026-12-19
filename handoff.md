@@ -25,7 +25,7 @@ left off:
 > ("Silicon Valley Young Entrepreneurs and Professionals") on Apache — nothing to do with this repo. Older
 > notes in this file that say svyep.org are wrong; verify deploys against **svyep.com**.
 
-Last updated: 2026-11-27.
+Last updated: 2026-12-18.
 
 ## What this is
 
@@ -165,6 +165,12 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ## Done recently
 
+- **2026-12-18: Google listed the homepage as "Something went wrong • SVYEP".** The server was fine; when a page script
+  fails to load during hydration, SvelteKit replaces the prerendered page with `+error.svelte`, and Googlebot indexed
+  that. `src/hooks.client.ts` now keeps the prerendered HTML instead. Don't remove it. Google updates its listing only
+  after a recrawl (Search Console → URL inspection → Request indexing speeds it up).
+- **2026-12-18: Chronicle "Stories" tab was empty** because every story had passed the one-year archive cutoff. The
+  newest 5 articles of each type now always stay listed (`keptPerType` in `src/lib/server/chronicle.ts`).
 - **2026-11-27 overhaul, then visual rollback (merged to `main` and LIVE on 2026-11-27).**
   A "deslop" redesign (see `OVERHAUL.md`) was tried; the user preferred the original fonts, sizes and animations,
   so every page, component, style and data file was restored to the pre-overhaul look. Kept from the overhaul (no
