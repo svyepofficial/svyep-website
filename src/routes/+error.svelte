@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import Button from '$lib/components/Button.svelte';
 </script>
 
 <svelte:head>
@@ -14,5 +15,5 @@
 	<p class="max-w-md text-zinc-400">
 		{page.status === 404 ? 'The link may be old or mistyped.' : 'Please try again in a moment.'}
 	</p>
-	<a href="/" class="btn btn-primary">Back to home</a>
+	<Button href="/">Back to home</Button>
 </div>
