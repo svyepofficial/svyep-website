@@ -169,7 +169,7 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ## Done recently
 
-- **2026-12-23: security upgrade (branch `security-upgrades`, PREVIEW until the user approves the merge).**
+- **2026-12-23: security upgrade (merged to `main` and LIVE on 2026-12-23).**
   SvelteKit 2.70 → 3.7, Vite 7 → 8, vite-plugin-svelte 6 → 7, TypeScript 5 → 6, adapter-auto 6 → 10,
   prettier-plugin-svelte 3 → 4 (reformatted 12 `.svelte` files, whitespace only), and an npm `overrides` pin for
   `postcss-selector-parser` ^6.1.6. `npm audit`: 0 vulnerabilities (was 6). `{@const}` became `{const x = $derived(...)}`.
@@ -209,8 +209,9 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ### Team (end-of-list "awaiting a photo or bio" group: Derek, Leo, Lori)
 
-- **Zixuan Ye** has a blank title until the user sends one. Photo `zixuan-y.webp` came from `~/Downloads/zanda.png`
-  (the user mixed up the file names: `zixuan.png` was Zanda, `zanda.png` is Zixuan).
+- **Zixuan Ye** has a blank title until the user sends one. Photos: `zixuan-y.webp` is Zixuan (white shirt, light
+  background), `zanda-z.webp` is Zanda (navy suit, black background). The user deleted the source PNGs; the WebPs
+  in `static/images/about/` are the only copies.
 - **Placeholder images + bios needed**: **Derek Meng, Leo Shi** (added 2026-08-21, no photo
   and no bio yet), and **Lori Ji** (bio added 2026-08-25, still needs a photo).
   Previous member Lotus Wu also uses a placeholder. Drop
