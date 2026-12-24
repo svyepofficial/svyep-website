@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from '$lib/utils/cn';
+	import { cn } from '#lib/utils/cn.ts';
 	import { animate, stagger } from 'motion';
 	import { onMount } from 'svelte';
 	let { children, class: className = '' } = $props();

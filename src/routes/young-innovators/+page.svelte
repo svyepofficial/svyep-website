@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Button from '$lib/components/Button.svelte';
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
-	import Seo from '$lib/components/Seo.svelte';
-	import program from '$lib/data/young-innovators';
+	import Button from '#lib/components/Button.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
+	import Seo from '#lib/components/Seo.svelte';
+	import program from '#lib/data/young-innovators.ts';
 
 	import Lightbulb from 'phosphor-svelte/lib/Lightbulb';
 	import UsersThree from 'phosphor-svelte/lib/UsersThree';
@@ -186,7 +186,7 @@
 		</h3>
 		<div class="mt-8 grid w-full gap-6 md:grid-cols-3">
 			{#each program.approach as item, index}
-				{@const Icon = approachIcons[index]}
+				{const Icon = $derived(approachIcons[index])}
 				<div
 					class="shadow-glow-gray flex flex-col items-center gap-3 rounded-3xl border-2 border-white/5 bg-gray-800/80 p-7 text-center text-white transition-all hover:border-white/50 hover:bg-gray-700"
 				>
@@ -220,7 +220,7 @@
 
 		<div class="mt-10 flex flex-wrap justify-center gap-6">
 			{#each program.skills as skill, index}
-				{@const Icon = skillIcons[index]}
+				{const Icon = $derived(skillIcons[index])}
 				<div
 					class="shadow-glow-gray flex w-full max-w-[320px] flex-col items-center gap-3 rounded-3xl border-2 border-white/5 bg-gray-800/80 p-7 text-center text-white transition-all hover:border-white/50 hover:bg-gray-700 sm:w-[320px]"
 				>
@@ -430,7 +430,7 @@
 		</h3>
 		<div class="mt-8 grid w-full gap-6 sm:grid-cols-2 lg:grid-cols-3">
 			{#each program.offerings as offering, index}
-				{@const Icon = offeringIcons[index]}
+				{const Icon = $derived(offeringIcons[index])}
 				<div
 					class="shadow-glow-gray flex flex-col items-center gap-3 rounded-3xl border-2 border-white/5 bg-gray-800/80 p-7 text-center text-white transition-all hover:border-white/50 hover:bg-gray-700"
 				>
@@ -516,7 +516,7 @@
 
 		<div class="mt-10 flex flex-wrap justify-center gap-6">
 			{#each program.partnerReasons as reason, index}
-				{@const Icon = partnerIcons[index]}
+				{const Icon = $derived(partnerIcons[index])}
 				<div
 					class="shadow-glow-gray flex w-full max-w-[340px] flex-col items-center gap-3 rounded-3xl border-2 border-white/5 bg-gray-800/80 p-7 text-center text-white transition-all hover:border-white/50 hover:bg-gray-700 sm:w-[340px]"
 				>
@@ -650,8 +650,9 @@
 					or email <a
 						href="mailto:{program.email}"
 						class="text-indigo-400 underline underline-offset-4 transition hover:text-indigo-300"
-						>{program.email}</a
 					>
+						{program.email}
+					</a>
 				</span>
 			</div>
 			<p class="mt-6 text-sm leading-relaxed font-light text-gray-500">

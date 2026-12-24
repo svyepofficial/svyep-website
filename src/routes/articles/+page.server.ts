@@ -1,4 +1,4 @@
-import { getChroniclePage } from '$lib/server/chronicle';
+import { getChroniclePage } from '#lib/server/chronicle.ts';
 import type { PageServerLoad } from './$types';
 
 // Rendered per request: it reads query params and the archive cutoff moves with today's date.

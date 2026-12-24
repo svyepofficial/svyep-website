@@ -1,7 +1,7 @@
 <script lang="ts">
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
-	import about from '$lib/data/about';
-	import Seo from '$lib/components/Seo.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
+	import about from '#lib/data/about.ts';
+	import Seo from '#lib/components/Seo.svelte';
 </script>
 
 <Seo
@@ -45,16 +45,16 @@
 			At SVYEP, we empower high school students to become
 			<span class="font-serif font-medium text-indigo-600 italic">social entrepreneurs</span> who
 			identify real-world challenges, develop
-			<span class="font-serif font-medium text-indigo-600 italic"
-				>innovative and sustainable solutions</span
-			>, and create
+			<span class="font-serif font-medium text-indigo-600 italic">
+				innovative and sustainable solutions
+			</span>, and create
 			<span class="font-serif font-medium text-indigo-600 italic">meaningful impact</span>
 			in their communities. Through mentorship, real-world experiences, industry partnerships, and entrepreneurial
 			education, we equip students with the leadership, business, and problem-solving skills to build
 			ventures that create both
-			<span class="font-serif font-medium text-indigo-600 italic"
-				>economic value and positive social change</span
-			>.
+			<span class="font-serif font-medium text-indigo-600 italic">
+				economic value and positive social change
+			</span>.
 		</p>
 	</div>
 

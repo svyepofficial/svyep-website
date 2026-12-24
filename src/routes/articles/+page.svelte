@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
-	import { cn } from '$lib/utils/cn.js';
-	import Seo from '$lib/components/Seo.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
+	import { cn } from '#lib/utils/cn.js';
+	import Seo from '#lib/components/Seo.svelte';
 
 	let { data } = $props();
 	const sections = [
@@ -56,8 +56,10 @@
 					class={cn(
 						'hover:text-shadow-glow-white py-1 transition hover:text-white',
 						selected === label && 'text-shadow-glow-white text-white'
-					)}>{label}</a
+					)}
 				>
+					{label}
+				</a>
 			{/each}
 		</nav>
 		<div class="flex w-full flex-col gap-1">
@@ -120,16 +122,20 @@
 					<a
 						rel="prev"
 						href={`/articles?view=archive&page=${data.page - 1}`}
-						class="text-white hover:underline">Previous</a
+						class="text-white hover:underline"
 					>
+						Previous
+					</a>
 				{/if}
 				<span>Page {data.page} of {data.pages}</span>
 				{#if data.page < data.pages}
 					<a
 						rel="next"
 						href={`/articles?view=archive&page=${data.page + 1}`}
-						class="text-white hover:underline">Next</a
+						class="text-white hover:underline"
 					>
+						Next
+					</a>
 				{/if}
 			</nav>
 		{/if}

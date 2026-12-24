@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn, type WithElementRef } from '$lib/utils/cn';
+	import { cn, type WithElementRef } from '#lib/utils/cn.ts';
 	import type { HTMLAnchorAttributes, HTMLButtonAttributes } from 'svelte/elements';
 	import { tv, type VariantProps } from 'tailwind-variants';
 
@@ -45,11 +45,11 @@
 </script>
 
 {#if href}
-	<a {href} class={cn(buttonVariants({ variant, size }), className)} {...restProps}
-		>{@render children?.()}</a
-	>
+	<a {href} class={cn(buttonVariants({ variant, size }), className)} {...restProps}>
+		{@render children?.()}
+	</a>
 {:else}
-	<button class={cn(buttonVariants({ variant, size }), className)} {...restProps}
-		>{@render children?.()}</button
-	>
+	<button class={cn(buttonVariants({ variant, size }), className)} {...restProps}>
+		{@render children?.()}
+	</button>
 {/if}

@@ -1,5 +1,5 @@
 <script>
-	import { cn } from '$lib/utils/cn';
+	import { cn } from '#lib/utils/cn.ts';
 	let {
 		pauseOnHover = false,
 		vertical = false,

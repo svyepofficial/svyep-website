@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { DotLottieSvelte } from '@lottiefiles/dotlottie-svelte';
-	import Spotlight from '$lib/components/Spotlight.svelte';
-	import Button from '$lib/components/Button.svelte';
-	import home from '$lib/data/home';
+	import Spotlight from '#lib/components/Spotlight.svelte';
+	import Button from '#lib/components/Button.svelte';
+	import home from '#lib/data/home.ts';
 	import CaretDown from 'phosphor-svelte/lib/CaretDown';
 	import Star from 'phosphor-svelte/lib/Star';
 	import HandCoins from 'phosphor-svelte/lib/HandCoins';
 	import Envelope from 'phosphor-svelte/lib/Envelope';
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
-	import AnimateNumber from '$lib/components/AnimateNumber.svelte';
-	import AnimateText from '$lib/components/AnimateText.svelte';
-	import Marquee from '$lib/components/Marquee.svelte';
-	import Seo from '$lib/components/Seo.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
+	import AnimateNumber from '#lib/components/AnimateNumber.svelte';
+	import AnimateText from '#lib/components/AnimateText.svelte';
+	import Marquee from '#lib/components/Marquee.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 
 	let firstScroll: number = $state(0);
 	let secondScroll = $derived(firstScroll - 300);
@@ -104,9 +104,9 @@
 					<AnimateText class="text-shadow-glow-white text-right tracking-tighter text-white">
 						the
 					</AnimateText>
-					<AnimateText class="text-shadow-glow-blue font-serif text-indigo-600 italic"
-						>future</AnimateText
-					>
+					<AnimateText class="text-shadow-glow-blue font-serif text-indigo-600 italic">
+						future
+					</AnimateText>
 					<AnimateText class="text-shadow-glow-white text-right tracking-tighter text-white">
 						of
 					</AnimateText>
@@ -201,12 +201,12 @@
 			</h2>
 		</div>
 		<p class="max-w-[500px] px-2 text-center text-sm text-gray-400 sm:text-base lg:text-left">
-			<span class="text-white"
-				>Our <span class="bg-indigo-700 font-serif text-white italic">members</span> are entrepreneurs,
+			<span class="text-white">
+				Our <span class="bg-indigo-700 font-serif text-white italic">members</span> are entrepreneurs,
 				professionals, organizations, and most importantly, students, who are committed to growing through
-				connection, collaboration, and shared opportunities.</span
-			> By joining, they gain access to exclusive events, valuable resources, and a community that supports
-			their business journey.
+				connection, collaboration, and shared opportunities.
+			</span> By joining, they gain access to exclusive events, valuable resources, and a community that
+			supports their business journey.
 		</p>
 	</div>
 	<img
@@ -231,13 +231,13 @@
 				raised.
 			</h2>
 			<p class="max-w-[500px] px-2 text-center text-sm text-gray-400 sm:text-base lg:text-left">
-				<span class="text-white"
-					>We've <span class="bg-indigo-700 font-serif text-white italic">raised</span>
+				<span class="text-white">
+					We've <span class="bg-indigo-700 font-serif text-white italic">raised</span>
 					${home.statistics.raised} through investors and partnerships, demonstrating the strength and
-					trust of our growing network.</span
-				> This level of backing and funding reflects the confidence our partners have in our mission and
-				the value we deliver. It shows that our community believes in what we're building and the impact
-				we have on bright minds of the future.
+					trust of our growing network.
+				</span> This level of backing and funding reflects the confidence our partners have in our mission
+				and the value we deliver. It shows that our community believes in what we're building and the
+				impact we have on bright minds of the future.
 			</p>
 		</div>
 	</div>
@@ -281,13 +281,13 @@
 		style="transform: translateX({Math.min(-1000 + 2 * (fourthScroll ?? 0), 0)}px)"
 	>
 		<p class="max-w-[500px] px-2 text-center text-sm text-gray-400 lg:text-right lg:text-base">
-			<span class="text-white"
-				>We connect students with impactful <span class="bg-indigo-700 font-serif text-white italic"
-					>internship</span
-				>
-				opportunities at leading AI, tech, and innovative companies</span
-			>. Through hands-on experience, mentorship, and real-world projects, students gain valuable
-			skills and insights that prepare them for careers in various industries.
+			<span class="text-white">
+				We connect students with impactful <span class="bg-indigo-700 font-serif text-white italic">
+					internship
+				</span>
+				opportunities at leading AI, tech, and innovative companies
+			</span>. Through hands-on experience, mentorship, and real-world projects, students gain
+			valuable skills and insights that prepare them for careers in various industries.
 		</p>
 		<div class="flex flex-col items-center">
 			<h1
@@ -318,14 +318,14 @@
 				<AnimateNumber value={home.statistics.businesses_worked_with} />+
 			</h1>
 			<p class="hidden max-w-[500px] px-2 text-sm text-gray-400 lg:block lg:text-base">
-				<span class="text-white"
-					>We are committed to <span class="bg-indigo-700 font-serif text-white italic"
-						>partnering</span
-					> with various businesses and companies who have assisted in our mission of helping the younger
-					generation.</span
-				> From being invited to dinner by companies such as Google Fiber to partnering and hosting monumental
-				events, SVYEP is thankful to all organizations we have previously worked with and continue to
-				grow alongside.
+				<span class="text-white">
+					We are committed to <span class="bg-indigo-700 font-serif text-white italic">
+						partnering
+					</span> with various businesses and companies who have assisted in our mission of helping the
+					younger generation.
+				</span> From being invited to dinner by companies such as Google Fiber to partnering and hosting
+				monumental events, SVYEP is thankful to all organizations we have previously worked with and continue
+				to grow alongside.
 			</p>
 		</div>
 		<h2
@@ -336,14 +336,14 @@
 		<p
 			class="visible mt-8 max-w-[500px] px-2 text-center text-sm text-gray-400 lg:invisible lg:text-base"
 		>
-			<span class="text-white"
-				>We are committed to <span class="bg-indigo-700 font-serif text-white italic"
-					>partnering</span
-				> with various businesses and companies who have assisted in our mission of helping the younger
-				generation.</span
-			> From being invited to dinner by companies such as Google Fiber to partnering and hosting monumental
-			events, SVYEP is thankful to all organizations we have previously worked with and continue to grow
-			alongside.
+			<span class="text-white">
+				We are committed to <span class="bg-indigo-700 font-serif text-white italic">
+					partnering
+				</span> with various businesses and companies who have assisted in our mission of helping the
+				younger generation.
+			</span> From being invited to dinner by companies such as Google Fiber to partnering and hosting
+			monumental events, SVYEP is thankful to all organizations we have previously worked with and continue
+			to grow alongside.
 		</p>
 	</div>
 </section>
@@ -359,9 +359,9 @@
 		<h1
 			class="text-shadow-glow-white z-10 text-center font-serif text-4xl tracking-tighter text-white italic sm:w-[600px] sm:text-6xl"
 		>
-			“To unite <span class="text-shadow-glow-blue font-sans font-medium text-indigo-600"
-				>today's</span
-			>
+			“To unite <span class="text-shadow-glow-blue font-sans font-medium text-indigo-600">
+				today's
+			</span>
 			youth with
 			<span class="text-shadow-glow-blue font-sans font-medium text-indigo-600">tomorrow's</span>
 			social entrepreneurs”
@@ -417,8 +417,9 @@
 		We offer resources for
 		<span
 			class="font-serif italic underline decoration-indigo-600 decoration-[5px] underline-offset-8 text-shadow-none"
-			>your</span
-		> success.
+		>
+			your
+		</span> success.
 	</h1>
 	<!-- <div class="flex flex-col items-center">
 		<AnimateText class="text-center text-6xl tracking-tighter text-white sm:text-9xl sm:leading-24"

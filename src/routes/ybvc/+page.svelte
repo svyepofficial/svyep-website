@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Button from '$lib/components/Button.svelte';
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
-	import Seo from '$lib/components/Seo.svelte';
+	import Button from '#lib/components/Button.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 
 	type Competition = {
 		title: string;
@@ -98,8 +98,9 @@
 				target="_blank"
 				rel="noopener noreferrer"
 				class="text-indigo-400 underline underline-offset-4 transition hover:text-indigo-300"
-				>ybvcompetition.org</a
-			>.
+			>
+				ybvcompetition.org
+			</a>.
 		</p>
 	</section>
 </div>

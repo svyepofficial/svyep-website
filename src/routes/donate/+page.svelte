@@ -1,9 +1,9 @@
 <script lang="ts">
-	import AnimateNumber from '$lib/components/AnimateNumber.svelte';
-	import Button from '$lib/components/Button.svelte';
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
-	import home from '$lib/data/home';
-	import Seo from '$lib/components/Seo.svelte';
+	import AnimateNumber from '#lib/components/AnimateNumber.svelte';
+	import Button from '#lib/components/Button.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
+	import home from '#lib/data/home.ts';
+	import Seo from '#lib/components/Seo.svelte';
 </script>
 
 <Seo
@@ -42,6 +42,7 @@
 		class="mt-10"
 		target="_blank"
 		href="https://enroll.zellepay.com/qr-codes/?data=eyJuYW1lIjoiRURVQ0FUT1JTIEZPUiBJTVBBQ1QiLCJ0b2tlbiI6IjQwOC0yMTAtMjAyNCIsImFjdGlvbiI6InBheW1lbnQifQ"
-		>Donate now</Button
 	>
+		Donate now
+	</Button>
 </div>

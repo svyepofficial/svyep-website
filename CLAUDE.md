@@ -5,6 +5,7 @@ the decisions behind the current architecture.
 
 ## Commands
 
+- Node 22.17+ (`nvm use`; `.nvmrc`). The default Node 20 on this Mac fails with SvelteKit 3.
 - `npm run build && npm run preview` → http://localhost:4173 (`vite dev` can hang on this machine; see handoff).
 - Before committing: `npm run check` (0 errors expected), `npx prettier --check .`, `npm run build`. Gate commits on a
   passing build; don't chain `git commit` after a command whose failure you'd miss.

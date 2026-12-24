@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Button from '$lib/components/Button.svelte';
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
+	import Button from '#lib/components/Button.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
 	import { ArrowDown, ArrowUp } from 'phosphor-svelte';
 	import { fade } from 'svelte/transition';
-	import Seo from '$lib/components/Seo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 
 	const logoName = (path: string) =>
 		path
@@ -79,8 +79,10 @@
 			height="3600"
 			frameborder="0"
 			marginheight="0"
-			marginwidth="0">Loading...</iframe
+			marginwidth="0"
 		>
+			Loading...
+		</iframe>
 	{/if}
 	<div class="my-10 flex w-full flex-col items-center gap-4">
 		<div class="flex max-w-[900px] flex-col items-center px-4">

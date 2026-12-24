@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Button from '$lib/components/Button.svelte';
-	import { cn } from '$lib/utils/cn';
+	import Button from '#lib/components/Button.svelte';
+	import { cn } from '#lib/utils/cn.ts';
 	import List from 'phosphor-svelte/lib/List';
 	import X from 'phosphor-svelte/lib/X';
 
@@ -28,12 +28,12 @@
 			<a href="/impact" class="hover:text-shadow-glow-white transition hover:text-white">Impact</a>
 			<a href="/events" class="hover:text-shadow-glow-white transition hover:text-white">Events</a>
 			<a href="/ybvc" class="hover:text-shadow-glow-white transition hover:text-white">YBVC</a>
-			<a href="/young-innovators" class="hover:text-shadow-glow-white transition hover:text-white"
-				>Young Innovators</a
-			>
-			<a href="/articles" class="hover:text-shadow-glow-white transition hover:text-white"
-				>Articles</a
-			>
+			<a href="/young-innovators" class="hover:text-shadow-glow-white transition hover:text-white">
+				Young Innovators
+			</a>
+			<a href="/articles" class="hover:text-shadow-glow-white transition hover:text-white">
+				Articles
+			</a>
 			<!-- <a href="/donate" class="hover:text-shadow-glow-white transition hover:text-white">Merch</a> -->
 			<a href="/donate" class="hover:text-shadow-glow-white transition hover:text-white">Donate</a>
 		</div>
@@ -52,8 +52,8 @@
 					<List size={24} />
 				{:else}
 					<X size={24} />
-				{/if}</Button
-			>
+				{/if}
+			</Button>
 			<div
 				class={cn(
 					'shadow-glow-blue/5 absolute top-[70px] right-6  flex items-center rounded-2xl border-2 border-white/5 bg-gray-900 p-8 text-white backdrop-blur-xl transition-opacity xl:hidden',
@@ -66,43 +66,55 @@
 						class="hover:text-shadow-glow-white transition hover:text-white"
 						onclick={() => {
 							isMenuOpen = false;
-						}}>About Us</a
+						}}
 					>
+						About Us
+					</a>
 					<a
 						href="/impact"
 						class="hover:text-shadow-glow-white transition hover:text-white"
 						onclick={() => {
 							isMenuOpen = false;
-						}}>Impact</a
+						}}
 					>
+						Impact
+					</a>
 					<a
 						href="/events"
 						class="hover:text-shadow-glow-white transition hover:text-white"
 						onclick={() => {
 							isMenuOpen = false;
-						}}>Events</a
+						}}
 					>
+						Events
+					</a>
 					<a
 						href="/ybvc"
 						class="hover:text-shadow-glow-white transition hover:text-white"
 						onclick={() => {
 							isMenuOpen = false;
-						}}>YBVC</a
+						}}
 					>
+						YBVC
+					</a>
 					<a
 						href="/young-innovators"
 						class="hover:text-shadow-glow-white transition hover:text-white"
 						onclick={() => {
 							isMenuOpen = false;
-						}}>Young Innovators</a
+						}}
 					>
+						Young Innovators
+					</a>
 					<a
 						href="/articles"
 						class="hover:text-shadow-glow-white transition hover:text-white"
 						onclick={() => {
 							isMenuOpen = false;
-						}}>Articles</a
+						}}
 					>
+						Articles
+					</a>
 					<!-- <a href="/donate" class="hover:text-shadow-glow-white transition hover:text-white"
 						>Merch</a
 					> -->
@@ -111,8 +123,10 @@
 						class="hover:text-shadow-glow-white transition hover:text-white"
 						onclick={() => {
 							isMenuOpen = false;
-						}}>Donate</a
+						}}
 					>
+						Donate
+					</a>
 				</div>
 			</div>
 		</div>
@@ -132,8 +146,8 @@
 				<List size={32} />
 			{:else}
 				<X size={32} />
-			{/if}</Button
-		>
+			{/if}
+		</Button>
 		<div
 			class={cn(
 				'shadow-glow-blue/5 absolute top-[100px] right-8 flex items-center rounded-2xl border-2 border-white/5 bg-gray-900 p-8 text-white backdrop-blur-xl transition-opacity sm:hidden',
@@ -146,50 +160,64 @@
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Home</a
+					}}
 				>
+					Home
+				</a>
 				<a
 					href="/about"
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>About Us</a
+					}}
 				>
+					About Us
+				</a>
 				<a
 					href="/impact"
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Impact</a
+					}}
 				>
+					Impact
+				</a>
 				<a
 					href="/events"
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Events</a
+					}}
 				>
+					Events
+				</a>
 				<a
 					href="/ybvc"
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>YBVC</a
+					}}
 				>
+					YBVC
+				</a>
 				<a
 					href="/young-innovators"
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Young Innovators</a
+					}}
 				>
+					Young Innovators
+				</a>
 				<a
 					href="/articles"
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Articles</a
+					}}
 				>
+					Articles
+				</a>
 				<!-- <a href="/donate" class="hover:text-shadow-glow-white transition hover:text-white"
 					>Merch</a
 					> -->
@@ -198,21 +226,27 @@
 					class="hover:text-shadow-glow-white transition hover:text-white"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Donate</a
+					}}
 				>
+					Donate
+				</a>
 				<Button
 					variant="secondary"
 					href="/partner"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Partner</Button
+					}}
 				>
+					Partner
+				</Button>
 				<Button
 					href="/join"
 					onclick={() => {
 						isMobileMenuOpen = false;
-					}}>Join</Button
+					}}
 				>
+					Join
+				</Button>
 			</div>
 		</div>
 	</nav>

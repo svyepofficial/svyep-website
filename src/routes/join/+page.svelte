@@ -1,9 +1,9 @@
 <script lang="ts">
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
 	import Star from 'phosphor-svelte/lib/Star';
 	import HandCoins from 'phosphor-svelte/lib/HandCoins';
 	import Envelope from 'phosphor-svelte/lib/Envelope';
-	import Seo from '$lib/components/Seo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 </script>
 
 <Seo
@@ -21,8 +21,9 @@
 	/>
 	<div class="flex flex-col items-center">
 		<h1 class="text-shadow-glow-white text-center text-6xl tracking-tighter text-white sm:text-8xl">
-			Join us as a member <span class="text-shadow-glow-blue font-bold text-indigo-600">TODAY.</span
-			>
+			Join us as a member <span class="text-shadow-glow-blue font-bold text-indigo-600">
+				TODAY.
+			</span>
 		</h1>
 		<h2
 			class="max-w-[1000px] text-center font-serif text-lg tracking-tighter text-gray-200 sm:text-2xl"
@@ -60,7 +61,9 @@
 			height="1900"
 			frameborder="0"
 			marginheight="0"
-			marginwidth="0">Loading...</iframe
+			marginwidth="0"
 		>
+			Loading...
+		</iframe>
 	</div>
 </div>

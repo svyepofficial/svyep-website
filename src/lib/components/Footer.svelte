@@ -33,33 +33,37 @@
 		<div class="flex w-[300px] justify-center gap-8 text-sm font-extralight text-gray-400">
 			<div class="flex flex-col items-center gap-2">
 				<a href="/" class="hover:text-shadow-glow-white transition hover:text-white">Home</a>
-				<a href="/about" class="hover:text-shadow-glow-white transition hover:text-white"
-					>About Us</a
-				>
-				<a href="/impact" class="hover:text-shadow-glow-white transition hover:text-white">Impact</a
-				>
+				<a href="/about" class="hover:text-shadow-glow-white transition hover:text-white">
+					About Us
+				</a>
+				<a href="/impact" class="hover:text-shadow-glow-white transition hover:text-white">
+					Impact
+				</a>
 			</div>
 			<div class="flex flex-col items-center gap-2">
-				<a href="/events" class="hover:text-shadow-glow-white transition hover:text-white">Events</a
-				>
+				<a href="/events" class="hover:text-shadow-glow-white transition hover:text-white">
+					Events
+				</a>
 				<a href="/ybvc" class="hover:text-shadow-glow-white transition hover:text-white">YBVC</a>
-				<a href="/articles" class="hover:text-shadow-glow-white transition hover:text-white"
-					>Articles</a
-				>
+				<a href="/articles" class="hover:text-shadow-glow-white transition hover:text-white">
+					Articles
+				</a>
 				<!-- <a href="/donate" class="hover:text-shadow-glow-white transition hover:text-white">Merch</a> -->
-				<a href="/donate" class="hover:text-shadow-glow-white transition hover:text-white">Donate</a
-				>
+				<a href="/donate" class="hover:text-shadow-glow-white transition hover:text-white">
+					Donate
+				</a>
 			</div>
 			<div class="flex flex-col items-center gap-2">
-				<a href="/partner" class="hover:text-shadow-glow-white transition hover:text-white"
-					>Partner</a
-				>
+				<a href="/partner" class="hover:text-shadow-glow-white transition hover:text-white">
+					Partner
+				</a>
 				<a href="/join" class="hover:text-shadow-glow-white transition hover:text-white">Join</a>
 				<a
 					href="/young-innovators"
 					class="hover:text-shadow-glow-white text-center transition hover:text-white"
-					>Young Innovators</a
 				>
+					Young Innovators
+				</a>
 			</div>
 		</div>
 	</div>

@@ -1,11 +1,11 @@
 <script lang="ts">
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
 	import { mount, onMount } from 'svelte';
-	import impact from '$lib/data/impact';
-	import GlobeMarker from '$lib/components/GlobeMarker.svelte';
+	import impact from '#lib/data/impact.ts';
+	import GlobeMarker from '#lib/components/GlobeMarker.svelte';
 	import { HandPointing, MouseScroll } from 'phosphor-svelte';
 	import { selectedLocation } from './state.svelte';
-	import Seo from '$lib/components/Seo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 
 	let globeElement: HTMLElement;
 

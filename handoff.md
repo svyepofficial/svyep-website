@@ -25,7 +25,7 @@ left off:
 > ("Silicon Valley Young Entrepreneurs and Professionals") on Apache — nothing to do with this repo. Older
 > notes in this file that say svyep.org are wrong; verify deploys against **svyep.com**.
 
-Last updated: 2026-12-18.
+Last updated: 2026-12-23.
 
 ## What this is
 
@@ -35,11 +35,14 @@ not hardcoded in components, so copy/roster/stats edits happen in `src/lib/data/
 
 ## Stack
 
-- **SvelteKit 2** (Svelte 5 runes) + **Vite 7** + **TypeScript**; **Tailwind CSS v4** + `@tailwindcss/typography`
+- **SvelteKit 3** (Svelte 5 runes) + **Vite 8** + **TypeScript 6**, **Node 22.17+** (`.nvmrc`; run `nvm use` first,
+  this Mac's default Node is 20 and Kit 3 refuses it); **Tailwind CSS v4** + `@tailwindcss/typography`
 - **mdsvex** for articles. Runtime: `globe.gl` (/impact), `phosphor-svelte` (icons),
   `motion` + `@lottiefiles/dotlottie-svelte` (animations), `tailwind-variants` / `clsx` / `tailwind-merge` (`cn()`).
 - `@sveltejs/adapter-auto` (Vercel). **Every page is prerendered** (root `+layout.ts`) except `/articles`, which
-  reads query params and a date-relative archive. `kit.prerender.origin` is `https://www.svyep.com`.
+  reads query params and a date-relative archive. Kit 3 has no `svelte.config.js`: all SvelteKit options
+  (mdsvex, adapter, `paths.origin` = `https://www.svyep.com`) are passed to `sveltekit({...})` in `vite.config.ts`.
+  Imports use `#lib/...` (package.json `imports`; Kit 3 removed `$lib`), with the `.ts` extension on `.ts` files.
 - Package manager: **npm** (`package-lock.json` is the lockfile; `bun.lock` was deleted in the overhaul because
   bun isn't installed here and Vercel must see exactly one lockfile). Never commit a `bun.lock` again.
 - Design: the original look (glows, animations, Lottie hero) is the spec — see the repo's `CLAUDE.md`.
@@ -166,6 +169,15 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ## Done recently
 
+- **2026-12-23: security upgrade (branch `security-upgrades`, PREVIEW until the user approves the merge).**
+  SvelteKit 2.70 → 3.7, Vite 7 → 8, vite-plugin-svelte 6 → 7, TypeScript 5 → 6, adapter-auto 6 → 10,
+  prettier-plugin-svelte 3 → 4 (reformatted 12 `.svelte` files, whitespace only), and an npm `overrides` pin for
+  `postcss-selector-parser` ^6.1.6. `npm audit`: 0 vulnerabilities (was 6). `{@const}` became `{const x = $derived(...)}`.
+  The lockfile was regenerated (npm refused to resolve the old one), so other packages moved within their ranges.
+  Verified locally: all pages 200, `/nope` 404, page screenshots match live, and the Google fix re-tested both ways.
+  Build still warns that mdsvex emits `context="module"` for each article (deprecated, harmless; mdsvex 1.x may fix it).
+  Kit 3's `vite preview` crashes if a requested file is missing; to simulate a broken chunk, overwrite it with a
+  `throw` instead of deleting it.
 - **2026-12-18: Google listed the homepage as "Something went wrong • SVYEP".** The server was fine; when a page script
   fails to load during hydration, SvelteKit replaces the prerendered page with `+error.svelte`, and Googlebot indexed
   that. `src/hooks.client.ts` now keeps the prerendered HTML instead. Don't remove it. Google updates its listing only

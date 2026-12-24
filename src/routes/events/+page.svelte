@@ -1,9 +1,9 @@
 <script lang="ts">
-	import Button from '$lib/components/Button.svelte';
-	import StarsBackground from '$lib/components/StarsBackground.svelte';
-	import events from '$lib/data/events';
-	import { cn } from '$lib/utils/cn';
-	import Seo from '$lib/components/Seo.svelte';
+	import Button from '#lib/components/Button.svelte';
+	import StarsBackground from '#lib/components/StarsBackground.svelte';
+	import events from '#lib/data/events.ts';
+	import { cn } from '#lib/utils/cn.ts';
+	import Seo from '#lib/components/Seo.svelte';
 </script>
 
 <Seo
