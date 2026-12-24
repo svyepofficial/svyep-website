@@ -195,9 +195,10 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
   `articles/ybvc/TeamPhoto for AboutUs.webp` (possible future group photo). Delete if not wanted.
 - **Default OG image is still `logo.png`.** A wide event photo would preview better when links are shared.
 
-### Team (end-of-list "awaiting a photo or bio" group: Zixuan, Derek, Leo, Lori)
+### Team (end-of-list "awaiting a photo or bio" group: Derek, Leo, Lori)
 
-- **Zixuan Ye** (added 2026-12-18) has a blank title until the user sends one, and also needs a photo.
+- **Zixuan Ye** has a blank title until the user sends one. Photo `zixuan-y.webp` came from `~/Downloads/zanda.png`
+  (the user mixed up the file names: `zixuan.png` was Zanda, `zanda.png` is Zixuan).
 - **Placeholder images + bios needed**: **Derek Meng, Leo Shi** (added 2026-08-21, no photo
   and no bio yet), and **Lori Ji** (bio added 2026-08-25, still needs a photo).
   Previous member Lotus Wu also uses a placeholder. Drop
