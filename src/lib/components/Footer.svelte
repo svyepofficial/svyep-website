@@ -68,6 +68,6 @@
 		</div>
 	</div>
 	<div class="m-2 flex flex-col text-center text-xs text-gray-500">
-		<p>© 2025 by the Silicon Valley Youth Entrepreneur Program</p>
+		<p>© {new Date().getFullYear()} by the Silicon Valley Youth Entrepreneur Program</p>
 	</div>
 </footer>

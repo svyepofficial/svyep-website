@@ -44,6 +44,8 @@
 				variant="outline"
 				size="icon"
 				class="hidden sm:block xl:hidden"
+				aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+				aria-expanded={isMenuOpen}
 				onclick={() => {
 					isMenuOpen = !isMenuOpen;
 				}}
@@ -138,6 +140,8 @@
 		<Button
 			class="fixed right-0 z-10 m-8 block sm:hidden"
 			size="icon"
+			aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
+			aria-expanded={isMobileMenuOpen}
 			onclick={() => {
 				isMobileMenuOpen = !isMobileMenuOpen;
 			}}

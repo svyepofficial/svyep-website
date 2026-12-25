@@ -25,7 +25,7 @@ left off:
 > ("Silicon Valley Young Entrepreneurs and Professionals") on Apache — nothing to do with this repo. Older
 > notes in this file that say svyep.org are wrong; verify deploys against **svyep.com**.
 
-Last updated: 2026-12-23.
+Last updated: 2026-12-25.
 
 ## What this is
 
@@ -169,6 +169,10 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ## Done recently
 
+- **2026-12-25: full live QA (desktop 1440 + mobile 390, scrolled frame by frame).** No console errors, broken images,
+  horizontal overflow or broken links; globe, mobile menu and Chronicle tabs work; frames match the pre-upgrade
+  deploy. Fixed: 404 heading was dark-on-dark (`text-white`), menu toggles got `aria-label`/`aria-expanded`, footer
+  year is now the build year. The `/join` Google Form requires a Google sign-in (form setting, user must change it).
 - **2026-12-23: security upgrade (merged to `main` and LIVE on 2026-12-23).**
   SvelteKit 2.70 → 3.7, Vite 7 → 8, vite-plugin-svelte 6 → 7, TypeScript 5 → 6, adapter-auto 6 → 10,
   prettier-plugin-svelte 3 → 4 (reformatted 12 `.svelte` files, whitespace only), and an npm `overrides` pin for
