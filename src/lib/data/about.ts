@@ -14,8 +14,7 @@ const about = {
 			position: 'Vice President',
 			description:
 				'Anthony is a senior at Stratford Preparatory Blackford in San Jose, California. He is a competitive tennis player with strong interests in entrepreneurship, data science, physics, and day trading. In his free time, he enjoys powerlifting, playing piano, and reading. For the past three years, Anthony has been devoted to providing new opportunities and connections for high school students across the world through SVYEP.',
-			image: '/images/about/anthony-w.webp',
-			imageStyle: 'transform: translateY(6%);'
+			image: '/images/about/anthony-w.webp'
 		},
 		{
 			name: 'Camille Wang',
@@ -29,88 +28,77 @@ const about = {
 			position: 'Executive Director',
 			description:
 				"Ethan Hao is a sophomore at The Harker School in California with a strong interest in AI, robotics, and business. Outside of the classroom, he is involved in his school's robotics club and swim team, where he enjoys challenging himself and working with others. Through SVYEP, he hopes to build meaningful connections, grow as a leader, and support other students' interests in exploring entrepreneurship.",
-			image: '/images/about/ethan-h.webp',
-			imageStyle: 'transform: scale(2.2) translateY(9%);'
+			image: '/images/about/ethan-h.webp'
 		},
 		{
 			name: 'Tyrone Tan',
 			position: 'Director of Finance',
 			description:
 				'Tyrone is a sophomore at Monta Vista High School in Cupertino, California. He is a passionate baseball player who has an interest in business. Through SVYEP, he hopes to build a foundation in business, obtain innovation skills, and to make an impact on other high schoolers.',
-			image: '/images/about/tyrone-t.webp',
-			imageStyle: 'transform: scale(1.95);'
+			image: '/images/about/tyrone-t.webp'
 		},
 		{
 			name: 'Isabella Xia',
 			position: 'Director of Marketing',
 			description:
 				'Isabella is a senior at Saint Francis High School in Mountain View, CA. She plays club volleyball and is also passionate about art. She is interested in pursuing business, engineering, and design. She aims to help students work towards their goals through the many opportunities SVYEP offers.',
-			image: '/images/about/isabella-x.webp',
-			imageStyle: 'transform: scale(2.0);'
+			image: '/images/about/isabella-x.webp'
 		},
 		{
 			name: 'Ethan Chen',
 			position: 'Community Outreach Director',
 			description:
 				'Ethan C is a student at The Harker School in San Jose, California. He is a very committed swimmer and enjoys cooking, participating in DECA and doing triathlons in his free time. Through SVYEP, he hopes to further develop his leadership and communication skills while inspiring students by providing them with meaningful opportunities to learn, grow, and achieve their goals.',
-			image: '/images/about/ethan-c.webp',
-			imageStyle: 'transform: scale(2.0) translateY(-2%);'
+			image: '/images/about/ethan-c.webp'
 		},
 		{
 			name: 'Elaine Luo',
 			position: 'Youth Leader',
 			description:
 				'Elaine is a junior at Saratoga High School in California who is involved in competitive speech, dance, and yearbook writing. Her background focuses heavily on communication and storytelling, which fuels her interest in exploring leadership and community impact. By participating in SVYEP, she aims to connect with a motivated network of peers, build a supportive environment for fresh ideas, and help young leaders drive meaningful change.',
-			image: '/images/about/elaine-l.webp',
-			imageStyle: 'transform: scale(1.05) translateY(10%);'
+			image: '/images/about/elaine-l.webp'
 		},
 		{
 			name: 'Michael Hung',
 			position: 'Youth Leader',
 			description:
 				'Michael Hung is a freshman at BASIS Independent Silicon Valley and a member of the varsity basketball team. He has a strong interest in artificial intelligence and long-term investing, which has inspired him to explore innovation and entrepreneurship. Through SVYEP, he hopes to develop and demonstrate his leadership skills while working alongside other motivated students. He is excited to collaborate with young entrepreneurs, contribute meaningful ideas, and gain valuable experience solving real-world challenges in a team environment.',
-			image: '/images/about/michael-h.webp',
-			imageStyle: 'transform: scale(1.10) translateY(-5%);'
+			image: '/images/about/michael-h.webp'
 		},
 		{
 			name: 'Cindy Zhang',
 			position: 'Youth Leader',
 			description:
 				'Cindy is a junior at Palo Alto High School with an emphasized interest in the usage of Artificial Intelligence in business operations. Through SVYEP, she aims to help younger audiences with an interest in business explore their passions. Outside of school, she enjoys staying involved in her community, attending workout classes, traveling, and hanging out with friends.',
-			image: '/images/about/cindy-z.webp',
-			imageStyle: 'transform: translateY(8%);'
+			image: '/images/about/cindy-z.webp'
 		},
 		{
 			name: 'Eric Cheung',
 			position: 'Youth Leader',
 			description:
 				'Eric is a junior at Crystal Springs Uplands School and competitive golfer who hopes to pursue business in college. Through SVYEP, he wants to acquire some basic business skills while also sharing and advancing his passion for entrepreneurship.',
-			image: '/images/about/eric-c.webp',
-			imageStyle: 'transform: translateY(12%);'
+			image: '/images/about/eric-c.webp'
 		},
 		{
 			name: 'Aiden Xue',
 			position: 'Youth Leader',
 			description:
 				'Aiden is a student at University Preparatory Academy in San Jose, California. He is very passionate about game design and boy scouts, and participates in sports such as track & field and swimming. Through SVYEP, he hopes to develop more visual design and entrepreneurial skills to both inspire and support others.',
-			image: '/images/about/aiden-x.webp',
-			imageStyle: 'transform: scale(2.3) translateY(7%);'
+			image: '/images/about/aiden-x.webp'
 		},
 		{
 			name: 'Zanda Zhu',
 			position: 'Youth Leader',
 			description:
 				'Zanda Zhu is a junior at BASIS Independent Silicon Valley with a passion for competitive programming and mathematics. A USACO Finalist and USAMO qualifier, he is president of the Competitive Programming Club and vice president of the Math Club. Zanda is a student developer on Leadways, an AI-powered school platform that teachers, the principal and families at a K-8 school use every day. Building software that real people depend on has taught him that AI makes careful engineering more important, not less. Through the Silicon Valley Youth Entrepreneurship Program (SVYEP), Zanda has volunteered at AI events and written articles summarizing them. He is also interested in how AI shapes public policy. Outside of academics, he plays piano and guitar and loves to swim.',
-			image: '/images/about/zanda-z.webp',
-			imageStyle: 'transform: scale(1.3) translateY(13%);'
+			image: '/images/about/zanda-z.webp'
 		},
 		{
 			name: 'Zixuan Ye',
 			position: '',
 			description:
 				'Zixuan Ye is a sophomore at Henry M. Gunn High School in Palo Alto, California, with interests in artificial intelligence, robotics, and computer science. He captains VEX Robotics team 1698V, a two-time World Championship finalist, and has reached USACO Gold and qualified for the AIME. He attended the 2026 UC Berkeley ROAR Academy, competed in the Simulation Racing Series, and serves as a ROAR Ambassador. Driven by a desire to apply technology to real-world challenges, Zixuan built Echo AI, an AI-powered accessibility app that helps deaf and hard-of-hearing people follow conversations through real-time transcription, speaker identification, and intelligent memory search.',
-			image: '/images/about/zixuan-y.webp',
-			imageStyle: 'transform: scale(1.3) translateY(10%);'
+			image: '/images/about/zixuan-y.webp'
 		},
 		// --- Awaiting a photo or bio (grouped at the end until provided) ---
 		{

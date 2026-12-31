@@ -70,12 +70,7 @@
 			{#each about.team as member}
 				<div class="flex flex-col items-center gap-2 px-3 pb-2">
 					<div class="mb-4 aspect-square w-full max-w-[22rem] overflow-hidden rounded-full">
-						<img
-							src={member.image}
-							alt=""
-							class="h-full w-full object-contain"
-							style={member.imageStyle}
-						/>
+						<img src={member.image} alt="" class="h-full w-full object-contain" />
 					</div>
 					<h1 class="font-serif text-3xl tracking-tighter">{member.name}</h1>
 					{#if member.position}

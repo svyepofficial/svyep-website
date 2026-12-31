@@ -25,7 +25,7 @@ left off:
 > ("Silicon Valley Young Entrepreneurs and Professionals") on Apache — nothing to do with this repo. Older
 > notes in this file that say svyep.org are wrong; verify deploys against **svyep.com**.
 
-Last updated: 2026-12-25.
+Last updated: 2026-12-30.
 
 ## What this is
 
@@ -104,7 +104,7 @@ Live at https://svyep.com — DNS is managed separately; Vercel handles the buil
 ## Team roster (about page)
 
 `src/lib/data/about.ts` exports `{ team, previous_members, advisors }`, each an array of
-`{ name, position, description?, education?, image, imageStyle? }` (typed as `Person`). To add a member: drop
+`{ name, position, description?, education?, image }` (typed as `Person`). To add a member: drop
 `static/images/about/<slug>.webp` and add an entry pointing `image` at `/images/about/<slug>.webp`.
 `description: 'Member bio coming soon.'` is the placeholder for a blank bio.
 
@@ -113,39 +113,20 @@ Live at https://svyep.com — DNS is managed separately; Vercel handles the buil
 
 Members without a photo use `/images/about/placeholder.svg` (a grey silhouette) until a headshot is provided.
 
-### Per-member photo adjustments
+### Photo framing (since 2026-12-30: baked into the files, no CSS)
 
-The template in `src/routes/about/+page.svelte` supports one optional framing field per member:
+Every headshot in `static/images/about/` is a **720x720 transparent WebP already framed the same way**: face height
+0.32 of the square, face centre at 0.42 from the top, horizontally centred. Zoomed slightly or moved down when the
+source was cropped too tight, so no straight photo edge shows inside the circle. The user asked for this so the page
+looks uniform. It replaces the old per-member `imageStyle` CSS transforms, which are gone from `about.ts` and the
+page. The team, advisor and previous-member circles all use these files as-is.
 
-- `imageStyle` — inline style on the `<img>` inside the transparent circle (e.g. `transform: scale(2) translateY(9%)`)
-  to frame cut-out headshots consistently. Circles are deliberately transparent (user decision, 2026-06-20).
-
-**Approach: NO cropping of source files.** The team grid uses `object-contain` (no base zoom on the
-`<img>` class), so every headshot is shown whole inside the circle (transparent bg blends with
-`bg-zinc-950`). Do NOT crop the source images — full subjects must stay visible. Per-member framing is
-done purely via the CSS `imageStyle` transform (scale to zoom, translateY to shift). The full-torso
-9:16 shots need big scale values to bring the face up to size; tight 3:4 shots need little/none.
-
-**Current per-member adjustments** (tuned interactively with the user):
-
-- Anthony Wang: `transform: translateY(6%);`
-- Ethan Hao: `transform: scale(2.2) translateY(9%);`
-- Ethan Chen: `transform: scale(2.0) translateY(-2%);`
-- Isabella Xia: `transform: scale(2.0);`
-- Aiden Xue: `transform: scale(2.3) translateY(7%);`
-- Elaine Luo: `transform: scale(1.05) translateY(10%);`
-- Tyrone Tan: `transform: scale(1.95);`
-- Zanda Zhu: `transform: scale(1.3) translateY(13%);` — the zoom hides the flat shoulder edges of the 3:4 photo.
-- Camille Wang: none (photo frames fine with plain `object-contain`).
-- Cindy Zhang: `transform: translateY(8%);`
-- Eric Cheung: `transform: translateY(12%);` — source is a tight 200x200 cut-out with almost no headroom, so
-  it only needs pushing down (face centre 0.35 → 0.47, matching Michael/Camille); no scale.
-
-**Tuning workflow (useful, reused a lot):** to pick `scale`/`translateY`/`rotate` without guessing,
-run a Python (Pillow + optional OpenCV Haar face-detect) script from `static/images/about/` that
-simulates `object-contain` + the CSS transform inside a circular mask and writes a contact sheet;
-`Read` the PNG to eyeball, then set the `imageStyle`. Face-height ~0.46–0.5 of the circle and face
-center ~0.45 vertically matches the rest of the team. Scratch scripts lived in `/tmp/`.
+To add a photo: cut out the background (macOS Vision `VNGenerateForegroundInstanceMaskRequest`, no download needed),
+detect the face (`VNDetectFaceRectanglesRequest`), scale and place it onto a 720x720 canvas with the numbers above,
+check it in a circle on `#09090b`, then `cwebp -q 86 -alpha_q 100`. The uncropped originals from before this change
+are in git: `git show 7a2c166:static/images/about/<name>.webp > out.webp`.
+Known limits: Eric (200px source) and Leana (290px) are low-resolution; Elaine and Michael show slight shoulder
+cut-offs at the circle edge because their sources are cropped tightly. Better source photos would fix all four.
 
 **Grid sizing (current):** circles are **fluid** — `aspect-square w-full max-w-[22rem]`, NOT a fixed
 `size-[22rem]`. Grid `max-w-[1300px] gap-x-6 gap-y-16 px-8`, card `px-3 pb-2`, bio text `text-base`.
@@ -169,6 +150,8 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ## Done recently
 
+- **2026-12-30: About photos made uniform.** Zixuan's and Zanda's backgrounds removed; every headshot re-cropped to the
+  same face size and position (see "Photo framing"); `imageStyle` removed.
 - **2026-12-25: full live QA (desktop 1440 + mobile 390, scrolled frame by frame).** No console errors, broken images,
   horizontal overflow or broken links; globe, mobile menu and Chronicle tabs work; frames match the pre-upgrade
   deploy. Fixed: 404 heading was dark-on-dark (`text-white`), menu toggles got `aria-label`/`aria-expanded`, footer
@@ -213,9 +196,9 @@ background (an Isabella-Liang `object-fill` backdrop was tried and removed per r
 
 ### Team (end-of-list "awaiting a photo or bio" group: Derek, Leo, Lori)
 
-- **Zixuan Ye** has a blank title until the user sends one. Photos: `zixuan-y.webp` is Zixuan (white shirt, light
-  background), `zanda-z.webp` is Zanda (navy suit, black background). The user deleted the source PNGs; the WebPs
-  in `static/images/about/` are the only copies.
+- **Zixuan Ye** has a blank title until the user sends one. Photos: `zixuan-y.webp` is Zixuan (white shirt),
+  `zanda-z.webp` is Zanda (navy suit). Both are cut out now. The user deleted the source PNGs; the uncropped WebPs
+  in git (commit `7a2c166`) are the only originals.
 - **Placeholder images + bios needed**: **Derek Meng, Leo Shi** (added 2026-08-21, no photo
   and no bio yet), and **Lori Ji** (bio added 2026-08-25, still needs a photo).
   Previous member Lotus Wu also uses a placeholder. Drop
