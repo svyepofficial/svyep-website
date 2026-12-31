@@ -110,7 +110,7 @@ const about = {
 			description:
 				'Zixuan Ye is a sophomore at Henry M. Gunn High School in Palo Alto, California, with interests in artificial intelligence, robotics, and computer science. He captains VEX Robotics team 1698V, a two-time World Championship finalist, and has reached USACO Gold and qualified for the AIME. He attended the 2026 UC Berkeley ROAR Academy, competed in the Simulation Racing Series, and serves as a ROAR Ambassador. Driven by a desire to apply technology to real-world challenges, Zixuan built Echo AI, an AI-powered accessibility app that helps deaf and hard-of-hearing people follow conversations through real-time transcription, speaker identification, and intelligent memory search.',
 			image: '/images/about/zixuan-y.webp',
-			imageStyle: 'transform: scale(1.45) translateY(12%);'
+			imageStyle: 'transform: scale(1.3) translateY(10%);'
 		},
 		// --- Awaiting a photo or bio (grouped at the end until provided) ---
 		{
